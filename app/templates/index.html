@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Sentiment Analyzer</h1>
+        <p>Analyze text and process Excel files with VADER sentiment rules.</p>
+      </header>
+
+      <section class="card">
+        <h2>Analyze Text</h2>
+        <label for="textInput">Text</label>
+        <textarea id="textInput" rows="5" placeholder="Write a sentence..."></textarea>
+        <button id="analyzeTextBtn" type="button">Analyze</button>
+        <pre id="textResult" class="result"></pre>
+      </section>
+
+      <section class="card">
+        <h2>Process Excel (.xlsx)</h2>
+        <p>Reads column 1 and replaces column 2 with sentiment labels.</p>
+        <input id="excelInput" type="file" accept=".xlsx" />
+        <button id="processExcelBtn" type="button">Process File</button>
+        <a id="downloadLink" class="hidden" download>Download Processed Excel</a>
+        <p id="excelStatus" class="status"></p>
+      </section>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>

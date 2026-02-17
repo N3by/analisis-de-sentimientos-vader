@@ -1,0 +1,28 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Environments
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local/editor/system
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+
+# Generated files
+*.log
+*.xlsx
+!sample_input.xlsx
+!sample_input_24.xlsx
